@@ -3,7 +3,8 @@
 **Finance student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
-<img width="400" height="400" alt="linkedin pfp (2)" src="https://github.com/user-attachments/assets/119a03fd-18d4-4e00-a3d3-c625d7f91f53" />
+<img width="200" alt="linkedin pfp (2)" src="https://github.com/user-attachments/assets/d7df3b8b-3756-4127-bc6f-cab1bfbcb883" />
+
 
 ## About me
 
