@@ -1,26 +1,23 @@
-# Hi, I'm (your name) 👋
+# Hi, I'm Devan 👋
 
-**(Your major) student · Future data analyst**
+**Finance student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
-(Your photo goes here.)
+<img width="400" height="400" alt="linkedin pfp (2)" src="https://github.com/user-attachments/assets/119a03fd-18d4-4e00-a3d3-c625d7f91f53" />
 
 ## About me
 
-<!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
-(Write two or three sentences about yourself: what you study, what you enjoy, and the job you would like one day.)
+I'm a Finance major at the University of Delaware's Lerner College of Business, with minors in Economics and FinTech. This past summer I worked as a Cost Analyst at W. L. Gore, where I built forecasts, ran variance analysis, and designed a Power BI inventory dashboard that the global team now uses. I'm most interested in roles where finance and data overlap, like FP&A, consulting, or financial analytics.
 
 ## My skills
 
-<!-- Mission 1: change each number. 1 = just starting, 5 = expert. -->
-
-| Skill | My level (1–5) |
+| Skill | My level (1-5) |
 | --- | --- |
-| Excel | 3 |
-| Python | 1 |
-| Data visualization | 2 |
-| Machine learning | 1 |
-| Presenting to a team | 3 |
+| Excel | 4 |
+| Python | 2 |
+| Data visualization | 5 |
+| Machine learning | 3 |
+| Presenting to a team | 5 |
 
 ## My projects
 
@@ -29,4 +26,5 @@
 
 ## Contact
 
-- LinkedIn: (paste your LinkedIn link here, or delete this line)
+- Email: devanw@udel.edu
+- LinkedIn: www.linkedin.com/in/devan-wasserman
