@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Can a Team of Trees Beat One Tree? | Devan Wasserman</title>
+<style>
+  :root {
+    --navy: #1f3a5f;
+    --blue: #3d6a99;
+    --light: #eef3f8;
+    --text: #2b2b2b;
+    --muted: #5f6b7a;
+    --white: #ffffff;
+    --border: #d9e2ec;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text);
+    background: var(--light);
+    line-height: 1.6;
+  }
+  .back {
+    display: block;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 14px 20px;
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .back:hover { text-decoration: underline; }
+  .top { background: var(--navy); }
+  header {
+    background: var(--navy);
+    color: var(--white);
+    padding: 24px 20px 56px;
+    text-align: center;
+  }
+  header h1 { font-size: 2.1rem; letter-spacing: 0.5px; }
+  header p { font-size: 1.05rem; opacity: 0.9; margin-top: 6px; }
+  main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 32px 20px 48px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+  }
+  .card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--blue);
+    border-radius: 8px;
+    padding: 22px;
+  }
+  .card h2 { color: var(--navy); font-size: 1.15rem; margin-bottom: 8px; }
+  .wide { grid-column: 1 / -1; }
+  .tags { display: flex; flex-wrap: wrap; gap: 10px; }
+  .tag {
+    background: var(--light);
+    color: var(--navy);
+    border: 1px solid var(--border);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.95rem;
+  }
+  footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding-bottom: 32px; }
+  @media (max-width: 600px) {
+    header h1 { font-size: 1.7rem; }
+    .card { padding: 18px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="top"><a class="back" href="../index.html">← Back to my portfolio</a></div>
+
+<header>
+  <h1>Can a Team of Trees Beat One Tree?</h1>
+  <p>A project by Devan Wasserman</p>
+</header>
+
+<main>
+  <section class="card wide">
+    <h2>The Business Question</h2>
+    <p>Can we predict customer churn more accurately than with a single decision tree?</p>
+  </section>
+  <section class="card">
+    <h2>What I Did</h2>
+    <p>I trained a random forest in Python: hundreds of decision trees that each vote on whether a customer will leave, and the majority wins.</p>
+  </section>
+  <section class="card">
+    <h2>What I Found</h2>
+    <p>The forest was more accurate on new customers than a single tree, because the individual trees' mistakes tend to cancel out.</p>
+  </section>
+  <section class="card wide">
+    <h2>Why It Matters</h2>
+    <p>Better predictions mean the company calls the right customers and wastes less money on the wrong ones.</p>
+  </section>
+  <section class="card wide">
+    <h2>Tools</h2>
+    <div class="tags">
+      <span class="tag">Python</span>
+      <span class="tag">pandas</span>
+      <span class="tag">scikit-learn (RandomForestClassifier)</span>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 Devan Wasserman</footer>
+
+</body>
+</html>
